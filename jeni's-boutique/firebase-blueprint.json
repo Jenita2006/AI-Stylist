@@ -1,0 +1,37 @@
+{
+  "collections": {
+    "activities": {
+      "fields": {
+        "userId": { "type": "string" },
+        "type": { "type": "string" },
+        "productId": { "type": "string", "optional": true },
+        "productName": { "type": "string", "optional": true },
+        "timestamp": { "type": "timestamp" },
+        "details": { "type": "string", "optional": true }
+      }
+    },
+    "orders": {
+      "fields": {
+        "userId": { "type": "string", "optional": true },
+        "email": { "type": "string" },
+        "name": { "type": "string" },
+        "items": { "type": "array" },
+        "totalAmount": { "type": "number" },
+        "status": { "type": "string" },
+        "timestamp": { "type": "timestamp" },
+        "address": { "type": "string" },
+        "phone": { "type": "string" }
+      }
+    },
+    "profiles": {
+      "fields": {
+        "userId": { "type": "string" },
+        "fullName": { "type": "string", "optional": true },
+        "email": { "type": "string" },
+        "phone": { "type": "string", "optional": true },
+        "address": { "type": "string", "optional": true },
+        "createdAt": { "type": "timestamp" }
+      }
+    }
+  }
+}

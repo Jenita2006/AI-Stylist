@@ -1,0 +1,6 @@
+{
+  "name": "OVIRA COUTURE",
+  "description": "An ultra-premium, AI-powered luxury fashion boutique combining premium fashion shopping, intelligent style analysis, personalized recommendations, and immersive brand storytelling.",
+  "requestFramePermissions": ["camera", "geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
